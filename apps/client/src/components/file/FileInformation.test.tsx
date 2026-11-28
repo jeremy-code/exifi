@@ -1,6 +1,7 @@
 import { describe, expect, test as baseTest } from "vitest";
 import { render } from "vitest-browser-react";
 
+import { m } from "#paraglide/messages";
 import { formatBytes } from "#utils/formatBytes";
 import { getFixture } from "@exifi/test-fixtures";
 
@@ -18,21 +19,23 @@ describe("FileInformation", () => {
 
     const screen = await render(<FileInformation file={file} />);
 
-    expect(screen.getByText("File information")).toBeInTheDocument();
+    expect(screen.getByText(m.files_file_info_title())).toBeInTheDocument();
 
     expect(
       // Matches both "File" and "File size", so filter to the correct element
-      screen.getByTerm("File").filter({ hasText: file.name }),
+      screen.getByTerm(m.files_file_info_file()).filter({ hasText: file.name }),
     ).toMatchTextContent(file.name);
-    expect(screen.getByTerm("File size")).toMatchTextContent(
+    expect(screen.getByTerm(m.files_file_info_file_size())).toMatchTextContent(
       formatBytes(file.size, undefined, { maximumFractionDigits: 1 }),
     );
-    expect(screen.getByTerm("Last modified").getByRole("time")).toHaveAttribute(
+    expect(
+      screen.getByTerm(m.files_file_info_last_modified()).getByRole("time"),
+    ).toHaveAttribute(
       "datetime",
       Temporal.Instant.fromEpochMilliseconds(file.lastModified).toString(),
     );
     await expect
-      .element(screen.getByTerm("Dimensions"))
-      .toHaveTextContent("1px \u00d7 1px");
+      .element(screen.getByTerm(m.files_file_info_dimensions()))
+      .toHaveTextContent(m.files_image_dimensions({ width: 1, height: 1 }));
   });
 });

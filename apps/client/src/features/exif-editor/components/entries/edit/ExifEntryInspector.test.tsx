@@ -4,6 +4,7 @@ import { render } from "vitest-browser-react";
 import { userEvent } from "vitest/browser";
 
 import { ExifEditorProvider } from "#features/exif-editor/contexts/ExifEditorContext";
+import { m } from "#paraglide/messages";
 import { getOrInsertEntry, serializeExifEntry } from "@exifi/core/exif/utils";
 import { encodeStringToUtf8 } from "@exifi/utils/encodeStringToUtf8";
 
@@ -33,10 +34,10 @@ describe("ExifEntryInspector", () => {
     );
 
     await userEvent.fill(
-      screen.getByLabelText("Image Description"),
+      screen.getByLabelText(m.exif_tag_title_image_description()),
       expectedImageDescription,
     );
-    await userEvent.click(screen.getByText("Save changes"));
+    await userEvent.click(screen.getByText(m.editor_inspector_save_changes()));
 
     const imageDescriptionEntry = exifData.ifd[0].getEntry("IMAGE_DESCRIPTION");
     expect(imageDescriptionEntry).not.toBe(null);

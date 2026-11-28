@@ -8,6 +8,7 @@ import { ExifData, type RationalObject } from "libexif-wasm";
 import { describe, expect, test as baseTest } from "vitest";
 import { render } from "vitest-browser-react";
 
+import { m } from "#paraglide/messages";
 import { parseDateStamp } from "@exifi/core/exif/date/dateStamp";
 import { parseDateTime } from "@exifi/core/exif/date/dateTime";
 import { parseTimeStamp } from "@exifi/core/exif/date/timeStamp";
@@ -136,18 +137,18 @@ describe("ExifDateTimeInformation", () => {
       parseDateTimeEntryObjects(plainAvifWithExif.json as ExifDataObject);
 
     expect(
-      screen.getByTerm("Date and Time").first().getByRole("time"),
+      screen.getByTerm(m.files_exif_date_time()).first().getByRole("time"),
     ).toHaveAttribute("datetime", dateTime?.toString());
     expect(
-      screen.getByTerm("Date and Time (Original)").getByRole("time"),
+      screen.getByTerm(m.files_exif_date_time_original()).getByRole("time"),
     ).toHaveAttribute("datetime", dateTimeOriginal?.toString());
     // While DATE_TIME_DIGITIZED exists, it is exactly the same as
     // DATE_TIME_ORIGINAL; hence, it shouldn't be included
     expect(
-      screen.getByTerm("Date and Time (Digitized)"),
+      screen.getByTerm(m.files_exif_date_time_digitized()),
     ).not.toBeInTheDocument();
     expect(
-      screen.getByTerm("Date and Time (GPS)").getByRole("time"),
+      screen.getByTerm(m.files_exif_date_time_gps()).getByRole("time"),
     ).toHaveAttribute("datetime", dateTimeGps?.toString());
   });
 });
