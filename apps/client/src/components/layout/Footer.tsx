@@ -31,7 +31,9 @@ const Footer = ({ className, ...props }: ComponentPropsWithRef<"footer">) => {
         </span>
         <Link
           underline={false}
-          className={buttonVariants}
+          className={(renderProps) =>
+            buttonVariants({ ...renderProps, variant: "surface" })
+          }
           href="https://github.com/jeremy-code/exifi"
         >
           <Github aria-hidden className="size-4 fill-current stroke-0" />
