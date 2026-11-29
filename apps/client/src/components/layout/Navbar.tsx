@@ -1,9 +1,10 @@
 import type { ComponentPropsWithRef } from "react";
 
-import { Link as RouterLink } from "@tanstack/react-router";
+import { Link as RouterLink, useMatch } from "@tanstack/react-router";
 import { cn, tv } from "tailwind-variants";
 
 import { Link } from "#components/common/Link";
+import { LanguageSwitcher } from "#components/misc/LanguageSwitcher";
 import { ThemeToggle } from "#components/misc/ThemeToggle";
 import { focusRing } from "@exifi/ui/utils/focusRing";
 
@@ -31,6 +32,7 @@ const navigationMenuTriggerVariants = tv({
 });
 
 const Navbar = ({ className, ...props }: NavbarProps) => {
+  const appMatch = useMatch({ from: "/_app", shouldThrow: false });
   return (
     <header
       className={cn(
@@ -44,7 +46,7 @@ const Navbar = ({ className, ...props }: NavbarProps) => {
           <img alt="" width="32" height="32" src="/favicon.svg" />
           exifi
         </Link>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
           <nav className="relative z-10 flex grow justify-center max-sm:hidden">
             <ul className="flex justify-center gap-2 rounded-md p-1">
               {getNavigationItems().map((item) => (
@@ -61,6 +63,12 @@ const Navbar = ({ className, ...props }: NavbarProps) => {
               ))}
             </ul>
           </nav>
+          {/**
+           * Since localization strategy is URL, language switcher implicitly
+           * redirects with hard reload. Hence, only display in static pages to
+           * prevent data loss.
+           */}
+          {appMatch === undefined ? <LanguageSwitcher /> : null}
           <ThemeToggle size="lg" />
           <MobileNav />
         </div>

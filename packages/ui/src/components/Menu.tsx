@@ -1,6 +1,6 @@
 import { Children } from "react";
 
-import { Check, ChevronRight, Dot } from "lucide-react";
+import { Check, ChevronRight } from "lucide-react";
 import {
   Menu as AriaMenu,
   MenuItem as AriaMenuItem,
@@ -54,12 +54,6 @@ const MenuItem = (props: MenuItemProps) => {
         props.children,
         (children, { selectionMode, isSelected, hasSubmenu }) => (
           <>
-            {isSelected && selectionMode === "multiple" ? (
-              <Check aria-hidden className="size-4" />
-            ) : null}
-            {isSelected && selectionMode === "single" ? (
-              <Dot aria-hidden className="size-4" />
-            ) : null}
             {typeof children === "string" ? (
               <Text
                 slot="label"
@@ -70,6 +64,12 @@ const MenuItem = (props: MenuItemProps) => {
             ) : (
               children
             )}
+            {isSelected && selectionMode === "multiple" ? (
+              <Check aria-hidden className="size-4" />
+            ) : null}
+            {isSelected && selectionMode === "single" ? (
+              <Check aria-hidden className="size-4" />
+            ) : null}
             {hasSubmenu && (
               <ChevronRight aria-hidden className="absolute right-2 size-4" />
             )}
