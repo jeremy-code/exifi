@@ -1,0 +1,51 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "viewer_tag_count": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} thẻ",
+        "countPlural=other": "{count} thẻ"
+      }
+    }
+  ],
+  "viewer_gps_map_error": "Đã tìm thấy GPS IFD trong siêu dữ liệu EXIF của ảnh, nhưng không tìm thấy tọa độ kinh độ và vĩ độ hợp lệ.",
+  "viewer_no_exif_title": "Thông tin Exif",
+  "viewer_no_exif_body": "Không tìm thấy dữ liệu Exif trong tệp này. Bạn có muốn {#editorLink}mở tệp trong trình chỉnh sửa{/editorLink} để thêm không?",
+  "viewer_makernote_title": "Makernote",
+  "viewer_makernote_entry_fallback_title": "ID {id} ({index})",
+  "viewer_tags_column_tag": "Thẻ",
+  "viewer_tags_column_name": "Tên",
+  "viewer_tags_column_support_level": "Mức hỗ trợ",
+  "viewer_tags_column_ifd_0": "IFD 0",
+  "viewer_tags_column_ifd_1": "IFD 1",
+  "viewer_tags_column_exif": "EXIF",
+  "viewer_tags_column_gps": "GPS",
+  "viewer_tags_column_interop": "Interop.",
+  "viewer_table_expand": "Mở rộng",
+  "viewer_table_collapse": "Thu gọn",
+  "viewer_table_resizer": "Thanh đổi kích thước",
+  "viewer_table_resizer_value": [
+    {
+      "declarations": ["input width", "local widthPlural = width: plural"],
+      "selectors": ["widthPlural"],
+      "match": {
+        "widthPlural=one": "{width} pixel",
+        "widthPlural=other": "{width} pixel"
+      }
+    }
+  ],
+  "viewer_tab_draggable_role": "có thể kéo",
+  "viewer_map_zoom_in": "Phóng to",
+  "viewer_map_zoom_out": "Thu nhỏ",
+  "viewer_map_marker_alt": "Điểm đánh dấu vị trí",
+  "viewer_map_attribution": "© {openStreetMapLink} và những người đóng góp",
+  "viewer_map_unknown_location": "Vị trí không rõ",
+  "viewer_map_geo_uri": "geo URI",
+  "viewer_map_search_label": "Nhập địa chỉ",
+  "viewer_map_search_clear": "Xóa tìm kiếm",
+  "viewer_map_search_provider": "Nhà cung cấp tìm kiếm",
+  "viewer_map_leaflet_title": "Thư viện JavaScript cho bản đồ tương tác",
+  "viewer_english_callout": "Rất tiếc, vì trình xem Exif này dựa trên một phiên bản libexif được biên dịch sang WebAssembly cho ngôn ngữ tiếng Anh, nên một số văn bản trong trình xem sẽ hiển thị bằng tiếng Anh. Hãy cân nhắc dùng {#editorLink}trình chỉnh sửa{/editorLink} để xem dữ liệu Exif của ảnh này với văn bản đã được bản địa hóa."
+}

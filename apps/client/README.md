@@ -14,5 +14,6 @@ The following languges are currently supported.
 - French/Français (<https://exifi.io/fr>)
 - Japanese/日本語 (<https://exifi.io/ja>)
 - Russian/Русский (<https://exifi.io/ru>)
+- Vietnamese/Tiếng Việt (<https://exifi.io/vi>)
 
 If you would like to add support for another language, consider [opening a new issue on GitHub](https://github.com/jeremy-code/exifi/issues/new/choose). You can also assist in translations on the Fink platform at the following URL: <https://fink.inlang.com/?repo=github.com/jeremy-code/exifi/>.

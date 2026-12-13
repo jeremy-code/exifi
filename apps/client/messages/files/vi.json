@@ -1,0 +1,78 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "files_unknown": "Không rõ",
+  "files_does_not_exist": "Không tồn tại",
+  "files_image_dimensions": "{width}px × {height}px",
+  "files_dropzone_remove_file": "Xóa tệp",
+  "files_dropzone_upload_file_icon": "Tải tệp lên",
+  "files_dropzone_drop_here": "Thả tệp vào đây",
+  "files_dropzone_drag_or_upload": "Kéo tệp vào đây hoặc {#uploadButton}tải tệp lên{/uploadButton}",
+  "files_url_input_label": "URL của tệp",
+  "files_url_input_invalid_url": "URL không hợp lệ",
+  "files_url_input_upload": "Tải lên",
+  "files_url_input_error_title": "Không thể tải từ URL",
+  "files_url_input_error_description": "Không thể tải {url}, lỗi: {message}.",
+  "files_file_info_title": "Thông tin tệp",
+  "files_file_info_preview_alt": "Xem trước {fileName}",
+  "files_file_info_file": "Tệp",
+  "files_file_info_file_size": "Kích thước tệp",
+  "files_file_info_last_modified": "Sửa đổi lần cuối",
+  "files_file_info_dimensions": "Kích thước ảnh",
+  "files_file_info_hash": "Mã băm tệp (SHA-256)",
+  "files_exif_info_title": "Thông tin Exif",
+  "files_exif_info_byte_order": "Thứ tự byte",
+  "files_exif_byte_order": [
+    {
+      "declarations": ["input byteOrder"],
+      "selectors": ["byteOrder"],
+      "match": {
+        "byteOrder=MOTOROLA": "Big-endian",
+        "byteOrder=INTEL": "Little-endian",
+        "byteOrder=*": "Không rõ"
+      }
+    }
+  ],
+  "files_exif_info_data_type": "Kiểu dữ liệu",
+  "files_exif_info_makernote": "Makernote",
+  "files_exif_info_makernote_entries": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} mục",
+        "countPlural=other": "{count} mục"
+      }
+    }
+  ],
+  "files_exif_info_makernote_unable_to_parse": "Không thể phân tích",
+  "files_exif_info_thumbnail": "Ảnh thu nhỏ",
+  "files_exif_info_number_of_entries": "Số lượng mục",
+  "files_exif_data_type": [
+    {
+      "declarations": ["input dataType"],
+      "selectors": ["dataType"],
+      "match": {
+        "dataType=UNCOMPRESSED_CHUNKY": "Không nén (chunky)",
+        "dataType=UNCOMPRESSED_PLANAR": "Không nén (planar)",
+        "dataType=UNCOMPRESSED_YCC": "Không nén (YCC)",
+        "dataType=COMPRESSED": "Đã nén",
+        "dataType=UNKNOWN": "Không rõ",
+        "dataType=*": "Không rõ"
+      }
+    }
+  ],
+  "files_exif_date_time": "Ngày và giờ",
+  "files_exif_date_time_original": "Ngày và giờ (gốc)",
+  "files_exif_date_time_digitized": "Ngày và giờ (số hóa)",
+  "files_exif_date_time_gps": "Ngày và giờ (GPS)",
+  "files_tab_unnamed_file": "Tệp chưa đặt tên",
+  "files_tab_new_tab": "Tab mới",
+  "files_tab_close": "Đóng tab",
+  "files_tabs_add_tab": "Tab mới",
+  "files_tab_panel_heading": "Tải tệp lên để xem siêu dữ liệu Exif",
+  "files_tab_panel_demo": "Để xem bản demo nhanh, {#demoLink}nhấn vào đây{/demoLink}.",
+  "files_tab_panel_or": "HOẶC",
+  "files_dialog_unsaved_changes_title": "Thay đổi chưa lưu",
+  "files_dialog_unsaved_changes_description": "Bạn có thay đổi chưa lưu và sẽ bị mất nếu tiếp tục.",
+  "files_dropzone_input_label": "Tải tệp lên"
+}

@@ -1,0 +1,9 @@
+{
+  "callout.alert": "Cảnh báo",
+  "combobox.selectedCount": "{count, plural, =0 {Chưa chọn mục nào} one {Đã chọn # mục} other {Đã chọn # mục}}.",
+  "dialog.dismiss": "Đóng",
+  "field.invalid": "Vui lòng nhập một giá trị hợp lệ.",
+  "field.valueMissing": "Trường này là bắt buộc.",
+  "dialog.close": "Đóng",
+  "toast.close": "Đóng"
+}
