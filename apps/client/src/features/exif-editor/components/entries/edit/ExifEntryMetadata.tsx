@@ -42,26 +42,22 @@ const ExifEntryMetadata = ({
   return (
     <Disclosure {...props}>
       <DataList orientation="horizontal" variant="bold">
-        <DataListItem>
-          <DataListItemLabel className="min-w-50">
-            {m.editor_metadata_tag()}
-          </DataListItemLabel>
+        <DataListItem className="grid sm:grid-cols-[--spacing(50)_minmax(0,1fr)]">
+          <DataListItemLabel>{m.editor_metadata_tag()}</DataListItemLabel>
           <DataListItemValue>
             {getEntryLabel(exifEntryObject)}
           </DataListItemValue>
         </DataListItem>
-        <DataListItem>
-          <DataListItemLabel className="min-w-50">
-            {m.editor_metadata_value()}
-          </DataListItemLabel>
+        <DataListItem className="grid sm:grid-cols-[--spacing(50)_minmax(0,1fr)]">
+          <DataListItemLabel>{m.editor_metadata_value()}</DataListItemLabel>
           <DataListItemValue>
             {exifEntryObject.formattedValue}
           </DataListItemValue>
         </DataListItem>
         <DisclosurePanel>
           <DataList>
-            <DataListItem>
-              <DataListItemLabel className="min-w-50">
+            <DataListItem className="grid sm:grid-cols-[--spacing(50)_minmax(0,1fr)]">
+              <DataListItemLabel>
                 {m.editor_metadata_tag_description()}
               </DataListItemLabel>
               <DataListItemValue>
@@ -71,16 +67,14 @@ const ExifEntryMetadata = ({
                 )}
               </DataListItemValue>
             </DataListItem>
-            <DataListItem>
-              <DataListItemLabel className="min-w-50">
-                {m.editor_metadata_ifd()}
-              </DataListItemLabel>
+            <DataListItem className="grid sm:grid-cols-[--spacing(50)_minmax(0,1fr)]">
+              <DataListItemLabel>{m.editor_metadata_ifd()}</DataListItemLabel>
               <DataListItemValue>
                 {getExifIfdName(exifEntryObject.ifd)}
               </DataListItemValue>
             </DataListItem>
-            <DataListItem>
-              <DataListItemLabel className="min-w-50">
+            <DataListItem className="grid sm:grid-cols-[--spacing(50)_minmax(0,1fr)]">
+              <DataListItemLabel>
                 {m.editor_metadata_support_level()}
               </DataListItemLabel>
               <DataListItemValue>
@@ -92,8 +86,8 @@ const ExifEntryMetadata = ({
                 )}
               </DataListItemValue>
             </DataListItem>
-            <DataListItem>
-              <DataListItemLabel className="min-w-50">
+            <DataListItem className="grid sm:grid-cols-[--spacing(50)_minmax(0,1fr)]">
+              <DataListItemLabel>
                 {m.editor_metadata_format()}
               </DataListItemLabel>
               <DataListItemValue>
@@ -105,8 +99,8 @@ const ExifEntryMetadata = ({
                 })}
               </DataListItemValue>
             </DataListItem>
-            <DataListItem>
-              <DataListItemLabel className="min-w-50">
+            <DataListItem className="grid sm:grid-cols-[--spacing(50)_minmax(0,1fr)]">
+              <DataListItemLabel>
                 {m.editor_metadata_components()}
               </DataListItemLabel>
               <DataListItemValue>
