@@ -1,0 +1,80 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "files_unknown": "Неизвестно",
+  "files_does_not_exist": "Не существует",
+  "files_image_dimensions": "{width} px × {height} px",
+  "files_dropzone_remove_file": "Удалить файл",
+  "files_dropzone_upload_file_icon": "Загрузить файл",
+  "files_dropzone_drop_here": "Перетащите файл сюда",
+  "files_dropzone_drag_or_upload": "Перетащите файл сюда или {#uploadButton}загрузите его{/uploadButton}",
+  "files_url_input_label": "URL файла",
+  "files_url_input_invalid_url": "Недопустимый URL",
+  "files_url_input_upload": "Загрузить",
+  "files_url_input_error_title": "Не удалось получить файл по URL",
+  "files_url_input_error_description": "Не удалось получить файл по адресу {url}: {message}.",
+  "files_file_info_title": "Информация о файле",
+  "files_file_info_preview_alt": "Предварительный просмотр: {fileName}",
+  "files_file_info_file": "Файл",
+  "files_file_info_file_size": "Размер файла",
+  "files_file_info_last_modified": "Последнее изменение",
+  "files_file_info_dimensions": "Размеры",
+  "files_file_info_hash": "Хеш файла (SHA-256)",
+  "files_exif_info_title": "Информация Exif",
+  "files_exif_info_byte_order": "Порядок байтов",
+  "files_exif_byte_order": [
+    {
+      "declarations": ["input byteOrder"],
+      "selectors": ["byteOrder"],
+      "match": {
+        "byteOrder=MOTOROLA": "От старшего байта к младшему",
+        "byteOrder=INTEL": "От младшего байта к старшему",
+        "byteOrder=*": "Неизвестно"
+      }
+    }
+  ],
+  "files_exif_info_data_type": "Тип данных",
+  "files_exif_info_makernote": "MakerNote",
+  "files_exif_info_makernote_entries": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} запись",
+        "countPlural=few": "{count} записи",
+        "countPlural=many": "{count} записей",
+        "countPlural=other": "{count} записи"
+      }
+    }
+  ],
+  "files_exif_info_makernote_unable_to_parse": "Не удалось разобрать",
+  "files_exif_info_thumbnail": "Миниатюра",
+  "files_exif_info_number_of_entries": "Количество записей",
+  "files_exif_data_type": [
+    {
+      "declarations": ["input dataType"],
+      "selectors": ["dataType"],
+      "match": {
+        "dataType=UNCOMPRESSED_CHUNKY": "Несжатый, чередующийся формат",
+        "dataType=UNCOMPRESSED_PLANAR": "Несжатый, плоскостной формат",
+        "dataType=UNCOMPRESSED_YCC": "Несжатый YCC",
+        "dataType=COMPRESSED": "Сжатый",
+        "dataType=UNKNOWN": "Неизвестно",
+        "dataType=*": "Неизвестно"
+      }
+    }
+  ],
+  "files_exif_date_time": "Дата и время",
+  "files_exif_date_time_original": "Дата и время (исходные)",
+  "files_exif_date_time_digitized": "Дата и время (оцифровки)",
+  "files_exif_date_time_gps": "Дата и время (GPS)",
+  "files_tab_unnamed_file": "Файл без имени",
+  "files_tab_new_tab": "Новая вкладка",
+  "files_tab_close": "Закрыть вкладку",
+  "files_tabs_add_tab": "Новая вкладка",
+  "files_tab_panel_heading": "Загрузите файл, чтобы просмотреть метаданные Exif",
+  "files_tab_panel_demo": "Для быстрой демонстрации {#demoLink}нажмите здесь{/demoLink}.",
+  "files_tab_panel_or": "ИЛИ",
+  "files_dialog_unsaved_changes_title": "Несохранённые изменения",
+  "files_dialog_unsaved_changes_description": "Если продолжить, несохранённые изменения будут потеряны.",
+  "files_dropzone_input_label": "Загрузка файла"
+}

@@ -9,6 +9,7 @@ import { Cog, Lock, Zap } from "lucide-react";
 
 import { Link as RouterLink } from "#components/common/Link";
 import { m } from "#paraglide/messages";
+import { getLocale } from "#paraglide/runtime";
 import { getBaseUrl } from "#utils/getBaseUrl";
 import {
   Accordion,
@@ -452,7 +453,7 @@ const Route = createFileRoute("/")({
               name: "exifi",
               url: getBaseUrl(),
               description: m.home_head_description(),
-              inLanguage: "en-US",
+              inLanguage: getLocale(),
               isPartOf: {
                 "@id": `${getBaseUrl()}/#website`,
               },

@@ -84,7 +84,7 @@ const viteConfig = defineConfig({
     tailwindcss({ optimize: { minify: true } }),
     zodCompiler(),
     optimizeLocales.vite({
-      locales: ["en-US", "de-DE", "es-ES", "fr-FR", "ja-JP"],
+      locales: ["en-US", "de-DE", "es-ES", "fr-FR", "ja-JP", "ru-RU"],
     }),
     fontless(),
     devtools(),

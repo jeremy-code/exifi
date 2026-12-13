@@ -98,6 +98,13 @@ conditions = { Language = ["ja"] }
 
 [[redirects]]
 from = "/*"
+to = "/ru/:splat"
+status = 301
+force = true
+conditions = { Language = ["ru"] }
+
+[[redirects]]
+from = "/*"
 to = "/de/404/index.html"
 status = 404
 # If from is "/404", prevent it from redirecting to "/404/index.html"
@@ -123,6 +130,13 @@ to = "/ja/404/index.html"
 status = 404
 force = true
 conditions = { Language = ["ja"] }
+
+[[redirects]]
+from = "/*"
+to = "/ru/404/index.html"
+status = 404
+force = true
+conditions = { Language = ["ru"] }
 
 # https://docs.netlify.com/manage/routing/redirects/redirect-options/#custom-404-page-handling
 [[redirects]]

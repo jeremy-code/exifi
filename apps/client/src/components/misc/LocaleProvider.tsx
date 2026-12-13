@@ -12,6 +12,7 @@ const ZOD_LOCALES = {
   es: zodLocales.es,
   fr: zodLocales.fr,
   ja: zodLocales.ja,
+  ru: zodLocales.ru,
 } satisfies Record<Locale, () => { localeError: z.core.$ZodErrorMap }>;
 
 const LocaleProvider = ({ children }: Readonly<{ children: ReactNode }>) => {

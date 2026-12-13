@@ -1,0 +1,9 @@
+{
+  "callout.alert": "Предупреждение",
+  "combobox.selectedCount": "{count, plural, =0 {Ничего не выбрано} one {Выбран # элемент} few {Выбрано # элемента} many {Выбрано # элементов} other {Выбрано # элемента}}.",
+  "dialog.dismiss": "Скрыть",
+  "field.invalid": "Введите допустимое значение.",
+  "field.valueMissing": "Это поле обязательно.",
+  "dialog.close": "Закрыть",
+  "toast.close": "Закрыть"
+}

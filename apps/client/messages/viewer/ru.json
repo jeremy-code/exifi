@@ -1,0 +1,55 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "viewer_tag_count": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} тег",
+        "countPlural=few": "{count} тега",
+        "countPlural=many": "{count} тегов",
+        "countPlural=other": "{count} тега"
+      }
+    }
+  ],
+  "viewer_gps_map_error": "В метаданных EXIF изображения найден GPS IFD, но действительные координаты долготы и широты отсутствуют.",
+  "viewer_no_exif_title": "Информация Exif",
+  "viewer_no_exif_body": "В этом файле не найдены данные Exif. Хотите {#editorLink}открыть его в редакторе{/editorLink} и добавить их?",
+  "viewer_makernote_title": "MakerNote",
+  "viewer_makernote_entry_fallback_title": "ID {id} ({index})",
+  "viewer_tags_column_tag": "Тег",
+  "viewer_tags_column_name": "Название",
+  "viewer_tags_column_support_level": "Уровень поддержки",
+  "viewer_tags_column_ifd_0": "IFD 0",
+  "viewer_tags_column_ifd_1": "IFD 1",
+  "viewer_tags_column_exif": "EXIF",
+  "viewer_tags_column_gps": "GPS",
+  "viewer_tags_column_interop": "Совместимость",
+  "viewer_table_expand": "Развернуть",
+  "viewer_table_collapse": "Свернуть",
+  "viewer_table_resizer": "Изменение размера",
+  "viewer_table_resizer_value": [
+    {
+      "declarations": ["input width", "local widthPlural = width: plural"],
+      "selectors": ["widthPlural"],
+      "match": {
+        "widthPlural=one": "{width} пиксель",
+        "widthPlural=few": "{width} пикселя",
+        "widthPlural=many": "{width} пикселей",
+        "widthPlural=other": "{width} пикселя"
+      }
+    }
+  ],
+  "viewer_tab_draggable_role": "перетаскиваемый элемент",
+  "viewer_map_zoom_in": "Увеличить масштаб",
+  "viewer_map_zoom_out": "Уменьшить масштаб",
+  "viewer_map_marker_alt": "Маркер местоположения",
+  "viewer_map_attribution": "© участники {openStreetMapLink}",
+  "viewer_map_unknown_location": "Неизвестное местоположение",
+  "viewer_map_geo_uri": "URI геолокации",
+  "viewer_map_search_label": "Введите адрес",
+  "viewer_map_search_clear": "Очистить поиск",
+  "viewer_map_search_provider": "Служба поиска",
+  "viewer_map_leaflet_title": "Библиотека JavaScript для интерактивных карт",
+  "viewer_english_callout": "К сожалению, просмотрщик Exif основан на версии libexif, скомпилированной в WebAssembly для английской локали, поэтому часть текста будет отображаться на английском. Чтобы увидеть локализованный текст, попробуйте открыть изображение в {#editorLink}редакторе{/editorLink}."
+}
