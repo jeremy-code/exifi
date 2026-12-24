@@ -8,10 +8,10 @@
     "./*": "./src/*.ts"
   },
   "devDependencies": {
-    "@tanstack/eslint-plugin-query": "^5.108.7",
+    "@tanstack/eslint-plugin-query": "^5.108.9",
     "@tanstack/eslint-plugin-router": "^1.163.0",
     "eslint-plugin-tailwindcss": "^4.4.0",
-    "eslint-plugin-turbo": "^2.11.15",
-    "eslint-plugin-zod": "^5.5.0"
+    "eslint-plugin-turbo": "^2.11.17",
+    "eslint-plugin-zod": "^5.6.2"
   }
 }

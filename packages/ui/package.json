@@ -14,8 +14,8 @@
     "lint": "oxlint --type-aware --type-check"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
-    "lucide-react": "^1.92.0",
+    "@base-ui/react": "^1.10.0",
+    "lucide-react": "^1.96.0",
     "react-aria": "^3.54.0",
     "react-aria-components": "^1.23.0",
     "tailwind-merge": "^3.7.3",
